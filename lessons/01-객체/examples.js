@@ -17,9 +17,13 @@ console.log("삭제 후:", user);
 console.log("'name' in user:", "name" in user);
 console.log("'age' in user:", "age" in user);
 
-const obj = { a: 1, b: 2, c: 3 };
+const obj = { 
+  a: 1,
+  b: 2,
+  c: 3 
+};
 process.stdout.write("for...in: ");
-for (const k in obj) {
+for (const k in obj) { // iteration 
   process.stdout.write(k + "=" + obj[k] + " ");
 }
 console.log("");
